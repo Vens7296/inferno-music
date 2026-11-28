@@ -8,7 +8,7 @@
     "callsign": "",
     "tag": "",
     "motto": "",
-    "portrait": "media/vens/portrait/1795884060391-st1sjur.png",
+    "portrait": "media/vens/portrait/1795884150949-g9holyn.png",
     "description": "",
     "achievements": [],
     "screenshots": [],
@@ -87,7 +87,8 @@
     "videos": [],
     "tracks": [
       "madmax.mp3",
-      "madmax2.mp3"
+      "madmax2.mp3",
+      "media/madmax/tracks/1795892331331-x99fx47.mp3"
     ],
     "visible": true
   },
