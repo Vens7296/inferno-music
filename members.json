@@ -111,7 +111,10 @@
     "achievements": [],
     "screenshots": [],
     "videos": [],
-    "tracks": [],
+    "tracks": [
+      "media/alex/tracks/1795900081546-tcygdjj.mp3",
+      "media/alex/tracks/1795900094076-5gk7gfc.mp3"
+    ],
     "visible": true,
     "statusId": "active"
   },
