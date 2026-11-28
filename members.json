@@ -90,9 +90,11 @@
     "tracks": [
       "madmax.mp3",
       "madmax2.mp3",
-      "media/madmax/tracks/1795892331331-x99fx47.mp3"
+      "media/madmax/tracks/1795892331331-x99fx47.mp3",
+      "media/madmax/tracks/1795896604593-g8xgnjy.mp3"
     ],
-    "visible": true
+    "visible": true,
+    "cycle": true
   },
   "alex": {
     "name": "Alex.V",
