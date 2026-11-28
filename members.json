@@ -14,10 +14,12 @@
     "screenshots": [],
     "videos": [],
     "tracks": [
-      "vens.mp3"
+      "vens.mp3",
+      "media/vens/tracks/1795894956521-8me5flp.mp3"
     ],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "cycle": false
   },
   "snake": {
     "name": "Snake",
