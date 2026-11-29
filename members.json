@@ -356,5 +356,22 @@
     "activeStatus": "active",
     "caption": "original",
     "showYear": true
+  },
+  "light": {
+    "name": "Light",
+    "since": 2017,
+    "rank": "Original",
+    "tag": "",
+    "status": "",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/light/portrait/1795991492707-8ncpx10.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true
   }
 }
