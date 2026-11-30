@@ -389,6 +389,21 @@
     ],
     "activeStatus": "active",
     "caption": "original",
-    "showYear": true
+    "showYear": true,
+    "categories": [],
+    "categoryLabel": "Братство",
+    "music": {
+      "tracks": [
+        "lion.mp3",
+        "johnny.mp3",
+        "hellrider.mp3",
+        "Duncan.mp3",
+        "Stormtroopers.mp3",
+        "media/hall/tracks/1796059372617-w0oisn0.mp3"
+      ],
+      "randomStart": true,
+      "shuffle": false,
+      "cycle": true
+    }
   }
 }
