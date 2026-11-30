@@ -459,5 +459,23 @@
     "achievements": [],
     "visible": true,
     "statusId": "former"
+  },
+  "flonnyx": {
+    "name": "Flonnyx",
+    "since": 2018,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/flonnyx/portrait/1796074531968-0v2k0a4.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "statusId": "former"
   }
 }
