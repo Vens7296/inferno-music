@@ -405,5 +405,23 @@
       "shuffle": false,
       "cycle": true
     }
+  },
+  "enigma": {
+    "name": "Enigma",
+    "since": 2018,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "enigma.jpg",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "statusId": "former"
   }
 }
