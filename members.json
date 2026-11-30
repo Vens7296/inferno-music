@@ -441,5 +441,23 @@
     "achievements": [],
     "visible": true,
     "statusId": "former"
+  },
+  "calvados": {
+    "name": "Calvados",
+    "since": 2018,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/calvados/portrait/1796073051792-mvhlbn4.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "statusId": "former"
   }
 }
