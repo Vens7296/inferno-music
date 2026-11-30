@@ -373,5 +373,22 @@
     "videos": [],
     "achievements": [],
     "visible": true
+  },
+  "zel": {
+    "name": "ZeL",
+    "since": 2017,
+    "rank": "Original",
+    "tag": "",
+    "status": "",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/zel/portrait/1796028161695-aw79fec.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false
   }
 }
