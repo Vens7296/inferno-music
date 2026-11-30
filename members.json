@@ -329,7 +329,7 @@
     "since": 2017,
     "rank": "Original",
     "tag": "",
-    "status": "",
+    "status": "В клане",
     "location": "",
     "callsign": "",
     "motto": "",
@@ -339,7 +339,8 @@
     "screenshots": [],
     "videos": [],
     "achievements": [],
-    "visible": true
+    "visible": true,
+    "statusId": "active"
   },
   "zel": {
     "name": "ZeL",
