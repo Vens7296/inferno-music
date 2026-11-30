@@ -182,24 +182,6 @@
     "visible": true,
     "statusId": "active"
   },
-  "markus": {
-    "name": "Markus",
-    "rank": "Original",
-    "since": 2014,
-    "status": "Экс-участник",
-    "location": "",
-    "callsign": "",
-    "tag": "",
-    "motto": "",
-    "portrait": "media/markus/portrait/1795723595231-51so8lb.png",
-    "description": "",
-    "achievements": [],
-    "screenshots": [],
-    "videos": [],
-    "tracks": [],
-    "visible": true,
-    "statusId": "former"
-  },
   "silver": {
     "name": "S1lver",
     "rank": "Original",
@@ -210,6 +192,24 @@
     "tag": "",
     "motto": "",
     "portrait": "silver.jpg",
+    "description": "",
+    "achievements": [],
+    "screenshots": [],
+    "videos": [],
+    "tracks": [],
+    "visible": true,
+    "statusId": "former"
+  },
+  "markus": {
+    "name": "Markus",
+    "rank": "Original",
+    "since": 2014,
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "tag": "",
+    "motto": "",
+    "portrait": "media/markus/portrait/1796041981398-1rx5wr7.png",
     "description": "",
     "achievements": [],
     "screenshots": [],
@@ -324,39 +324,6 @@
     "visible": true,
     "statusId": "former"
   },
-  "_hallSettings": {
-    "statuses": [
-      {
-        "id": "active",
-        "name": "В клане"
-      },
-      {
-        "id": "former",
-        "name": "Экс-участник"
-      },
-      {
-        "id": "lost",
-        "name": "Связь потеряна"
-      }
-    ],
-    "projects": [
-      {
-        "id": "samp",
-        "name": "SA-MP"
-      },
-      {
-        "id": "bannerlord",
-        "name": "Bannerlord Online"
-      },
-      {
-        "id": "majestic",
-        "name": "Majestic RP"
-      }
-    ],
-    "activeStatus": "active",
-    "caption": "original",
-    "showYear": true
-  },
   "light": {
     "name": "Light",
     "since": 2017,
@@ -390,5 +357,38 @@
     "videos": [],
     "achievements": [],
     "visible": true
+  },
+  "_hallSettings": {
+    "statuses": [
+      {
+        "id": "active",
+        "name": "В клане"
+      },
+      {
+        "id": "former",
+        "name": "Экс-участник"
+      },
+      {
+        "id": "lost",
+        "name": "Связь потеряна"
+      }
+    ],
+    "projects": [
+      {
+        "id": "samp",
+        "name": "SA-MP"
+      },
+      {
+        "id": "bannerlord",
+        "name": "Bannerlord Online"
+      },
+      {
+        "id": "majestic",
+        "name": "Majestic RP"
+      }
+    ],
+    "activeStatus": "active",
+    "caption": "original",
+    "showYear": true
   }
 }
