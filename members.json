@@ -46,7 +46,9 @@
     "achievements": [],
     "screenshots": [],
     "videos": [],
-    "tracks": [],
+    "tracks": [
+      "media/snake/tracks/1796156914747-a4g8gf5.mp3"
+    ],
     "visible": true,
     "statusId": "active",
     "categories": [
@@ -55,7 +57,8 @@
     "projects": [
       "majestic",
       "samp"
-    ]
+    ],
+    "cycle": true
   },
   "madmax": {
     "name": "MadMax",
