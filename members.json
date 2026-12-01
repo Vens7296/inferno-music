@@ -47,7 +47,8 @@
     "screenshots": [],
     "videos": [],
     "tracks": [
-      "media/snake/tracks/1796156914747-a4g8gf5.mp3"
+      "media/snake/tracks/1796156914747-a4g8gf5.mp3",
+      "media/snake/tracks/1796157143694-szzgyjp.mp3"
     ],
     "visible": true,
     "statusId": "active",
@@ -58,7 +59,8 @@
       "majestic",
       "samp"
     ],
-    "cycle": true
+    "cycle": true,
+    "random": true
   },
   "madmax": {
     "name": "MadMax",
