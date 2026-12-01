@@ -42,23 +42,6 @@
     "visible": true,
     "statusId": "active"
   },
-  "gungster": {
-    "name": "GunGsteR",
-    "rank": "Original",
-    "since": 2014,
-    "status": "В клане",
-    "location": "",
-    "callsign": "",
-    "tag": "",
-    "motto": "",
-    "portrait": "media/gungster/portrait/1795799310323-4zyytjx.png",
-    "description": "",
-    "achievements": [],
-    "screenshots": [],
-    "videos": [],
-    "tracks": [],
-    "visible": true
-  },
   "madmax": {
     "name": "MadMax",
     "rank": "Original",
@@ -98,6 +81,23 @@
     ],
     "visible": true,
     "cycle": true
+  },
+  "gungster": {
+    "name": "GunGsteR",
+    "rank": "Original",
+    "since": 2014,
+    "status": "В клане",
+    "location": "",
+    "callsign": "",
+    "tag": "",
+    "motto": "",
+    "portrait": "media/gungster/portrait/1795799310323-4zyytjx.png",
+    "description": "",
+    "achievements": [],
+    "screenshots": [],
+    "videos": [],
+    "tracks": [],
+    "visible": true
   },
   "alex": {
     "name": "Alex.V",
@@ -359,55 +359,6 @@
     "achievements": [],
     "visible": true
   },
-  "_hallSettings": {
-    "statuses": [
-      {
-        "id": "active",
-        "name": "В клане"
-      },
-      {
-        "id": "former",
-        "name": "Экс-участник"
-      },
-      {
-        "id": "lost",
-        "name": "Связь потеряна"
-      }
-    ],
-    "projects": [
-      {
-        "id": "samp",
-        "name": "SA-MP"
-      },
-      {
-        "id": "bannerlord",
-        "name": "Bannerlord Online"
-      },
-      {
-        "id": "majestic",
-        "name": "Majestic RP"
-      }
-    ],
-    "activeStatus": "active",
-    "caption": "original",
-    "showYear": true,
-    "categories": [],
-    "categoryLabel": "Братство",
-    "music": {
-      "tracks": [
-        "lion.mp3",
-        "johnny.mp3",
-        "hellrider.mp3",
-        "Duncan.mp3",
-        "Stormtroopers.mp3",
-        "media/hall/tracks/1796059372617-w0oisn0.mp3",
-        "media/hall/tracks/1796150862850-jmhcacz.mp3"
-      ],
-      "randomStart": true,
-      "shuffle": false,
-      "cycle": true
-    }
-  },
   "enigma": {
     "name": "Enigma",
     "since": 2018,
@@ -519,5 +470,54 @@
     "achievements": [],
     "visible": true,
     "statusId": "active"
+  },
+  "_hallSettings": {
+    "statuses": [
+      {
+        "id": "active",
+        "name": "В клане"
+      },
+      {
+        "id": "former",
+        "name": "Экс-участник"
+      },
+      {
+        "id": "lost",
+        "name": "Связь потеряна"
+      }
+    ],
+    "projects": [
+      {
+        "id": "samp",
+        "name": "SA-MP"
+      },
+      {
+        "id": "bannerlord",
+        "name": "Bannerlord Online"
+      },
+      {
+        "id": "majestic",
+        "name": "Majestic RP"
+      }
+    ],
+    "activeStatus": "active",
+    "caption": "original",
+    "showYear": true,
+    "categories": [],
+    "categoryLabel": "Братство",
+    "music": {
+      "tracks": [
+        "lion.mp3",
+        "johnny.mp3",
+        "hellrider.mp3",
+        "Duncan.mp3",
+        "Stormtroopers.mp3",
+        "media/hall/tracks/1796059372617-w0oisn0.mp3",
+        "media/hall/tracks/1796150862850-jmhcacz.mp3"
+      ],
+      "randomStart": true,
+      "shuffle": false,
+      "cycle": true
+    }
   }
 }
