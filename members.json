@@ -500,5 +500,23 @@
     "visible": true,
     "statusId": "active",
     "cycle": false
+  },
+  "serb": {
+    "name": "Serb",
+    "since": 2020,
+    "rank": "Original",
+    "tag": "",
+    "status": "В клане",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/serb/portrait/1796140162211-68oyv95.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "statusId": "active"
   }
 }
