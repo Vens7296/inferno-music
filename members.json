@@ -22,7 +22,10 @@
     "visible": true,
     "statusId": "active",
     "cycle": true,
-    "random": false
+    "random": false,
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "snake": {
     "name": "Snake",
@@ -40,7 +43,10 @@
     "videos": [],
     "tracks": [],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "madmax": {
     "name": "MadMax",
@@ -118,7 +124,10 @@
       "media/alex/tracks/1795900094076-5gk7gfc.mp3"
     ],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "wiggle": {
     "name": "Wiggle",
@@ -139,7 +148,10 @@
       "media/wiggle/tracks/1795731521901-nom74mf.mp3"
     ],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "ivar": {
     "name": "IvaR",
@@ -198,7 +210,10 @@
     "videos": [],
     "tracks": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "markus": {
     "name": "Markus",
@@ -216,7 +231,10 @@
     "videos": [],
     "tracks": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "hokuto": {
     "name": "Hokuto",
@@ -234,7 +252,10 @@
     "videos": [],
     "tracks": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "ypiter": {
     "name": "Ypiter",
@@ -252,7 +273,10 @@
     "videos": [],
     "tracks": [],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "tawer": {
     "name": "TaWeR",
@@ -304,7 +328,10 @@
     "screenshots": [],
     "videos": [],
     "achievements": [],
-    "visible": true
+    "visible": true,
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "drey": {
     "name": "DreY",
@@ -322,7 +349,10 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "light": {
     "name": "Light",
@@ -429,7 +459,10 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   },
   "astaroth": {
     "name": "Astaroth",
