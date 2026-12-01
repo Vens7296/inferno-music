@@ -522,11 +522,13 @@
     "projects": [
       {
         "id": "samp",
-        "name": "SA-MP"
+        "name": "SA-MP",
+        "description": "Основа основ, место, где зародился наш клан, здесь игроки, что пришли в клан во времена SAMP, MTA, CRMP (2010-2020)"
       },
       {
         "id": "bannerlord",
-        "name": "Bannerlord Online"
+        "name": "Bannerlord Online",
+        "description": "Участники, откликнувшиеся на призыв лидера клана, собрали свои армии и присоединились к битвам за клан на землях Кальрадии"
       },
       {
         "id": "majestic",
