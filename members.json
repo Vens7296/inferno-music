@@ -574,7 +574,6 @@
     "statusId": "active",
     "cycle": false,
     "projects": [
-      "samp",
       "bannerlord",
       "majestic"
     ]
