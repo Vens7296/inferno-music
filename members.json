@@ -25,6 +25,11 @@
     "random": false,
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "bannerlord",
+      "samp",
+      "majestic"
     ]
   },
   "snake": {
@@ -46,6 +51,10 @@
     "statusId": "active",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "majestic",
+      "samp"
     ]
   },
   "madmax": {
@@ -86,7 +95,12 @@
       "media/madmax/tracks/1795896604593-g8xgnjy.mp3"
     ],
     "visible": true,
-    "cycle": true
+    "cycle": true,
+    "projects": [
+      "samp",
+      "bannerlord",
+      "majestic"
+    ]
   },
   "gungster": {
     "name": "GunGsteR",
@@ -103,7 +117,12 @@
     "screenshots": [],
     "videos": [],
     "tracks": [],
-    "visible": true
+    "visible": true,
+    "projects": [
+      "samp",
+      "bannerlord",
+      "majestic"
+    ]
   },
   "alex": {
     "name": "Alex.V",
@@ -127,6 +146,11 @@
     "statusId": "active",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp",
+      "bannerlord",
+      "majestic"
     ]
   },
   "wiggle": {
@@ -151,6 +175,9 @@
     "statusId": "former",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp"
     ]
   },
   "ivar": {
@@ -174,7 +201,12 @@
       "media/ivar/tracks/1795982210777-jwmu34r.mp3"
     ],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "projects": [
+      "bannerlord",
+      "samp",
+      "majestic"
+    ]
   },
   "urban": {
     "name": "Urban",
@@ -192,7 +224,12 @@
     "videos": [],
     "tracks": [],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "projects": [
+      "majestic",
+      "samp",
+      "bannerlord"
+    ]
   },
   "silver": {
     "name": "S1lver",
@@ -213,6 +250,10 @@
     "statusId": "former",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp",
+      "majestic"
     ]
   },
   "markus": {
@@ -234,6 +275,9 @@
     "statusId": "former",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp"
     ]
   },
   "hokuto": {
@@ -255,6 +299,10 @@
     "statusId": "former",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "majestic",
+      "samp"
     ]
   },
   "ypiter": {
@@ -276,6 +324,11 @@
     "statusId": "active",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp",
+      "bannerlord",
+      "majestic"
     ]
   },
   "tawer": {
@@ -294,7 +347,10 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "projects": [
+      "samp"
+    ]
   },
   "barbosa": {
     "name": "Barbosa",
@@ -311,7 +367,10 @@
     "screenshots": [],
     "videos": [],
     "achievements": [],
-    "visible": true
+    "visible": true,
+    "projects": [
+      "samp"
+    ]
   },
   "sam65th": {
     "name": "Sam65th",
@@ -331,6 +390,9 @@
     "visible": true,
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp"
     ]
   },
   "drey": {
@@ -352,6 +414,9 @@
     "statusId": "former",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp"
     ]
   },
   "light": {
@@ -370,7 +435,12 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "projects": [
+      "samp",
+      "majestic",
+      "bannerlord"
+    ]
   },
   "zel": {
     "name": "ZeL",
@@ -387,7 +457,12 @@
     "screenshots": [],
     "videos": [],
     "achievements": [],
-    "visible": true
+    "visible": true,
+    "projects": [
+      "samp",
+      "majestic",
+      "bannerlord"
+    ]
   },
   "enigma": {
     "name": "Enigma",
@@ -405,7 +480,10 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "projects": [
+      "samp"
+    ]
   },
   "antaress": {
     "name": "Antaress",
@@ -423,7 +501,10 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "projects": [
+      "samp"
+    ]
   },
   "calvados": {
     "name": "Calvados",
@@ -441,7 +522,10 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "former"
+    "statusId": "former",
+    "projects": [
+      "samp"
+    ]
   },
   "flonnyx": {
     "name": "Flonnyx",
@@ -462,6 +546,10 @@
     "statusId": "former",
     "categories": [
       "c-mx52gth9-2p1ax2"
+    ],
+    "projects": [
+      "samp",
+      "majestic"
     ]
   },
   "astaroth": {
@@ -484,7 +572,12 @@
     "achievements": [],
     "visible": true,
     "statusId": "active",
-    "cycle": false
+    "cycle": false,
+    "projects": [
+      "samp",
+      "bannerlord",
+      "majestic"
+    ]
   },
   "serb": {
     "name": "Serb",
@@ -502,7 +595,11 @@
     "videos": [],
     "achievements": [],
     "visible": true,
-    "statusId": "active"
+    "statusId": "active",
+    "projects": [
+      "majestic",
+      "samp"
+    ]
   },
   "_hallSettings": {
     "statuses": [
