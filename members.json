@@ -478,5 +478,27 @@
     "achievements": [],
     "visible": true,
     "statusId": "former"
+  },
+  "astaroth": {
+    "name": "Astaroth",
+    "since": 2021,
+    "rank": "Original",
+    "tag": "",
+    "status": "В клане",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/astaroth/portrait/1796139734584-3cv9ub1.png",
+    "tracks": [
+      "media/astaroth/tracks/1796139923604-tvsxeo8.mp3",
+      "media/astaroth/tracks/1796140008962-mmjarzo.mp3"
+    ],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "statusId": "active",
+    "cycle": false
   }
 }
