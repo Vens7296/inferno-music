@@ -503,7 +503,13 @@
     "activeStatus": "active",
     "caption": "original",
     "showYear": true,
-    "categories": [],
+    "categories": [
+      {
+        "id": "c-mx52gth9-2p1ax2",
+        "name": "Elite",
+        "description": "Самые сильные игроки клана в период SAMP, его элита, те, кто смогли на высоком уровне овладеть навыками скролла и отличной игрой на диглах вдобавок"
+      }
+    ],
     "categoryLabel": "Братство",
     "music": {
       "tracks": [
