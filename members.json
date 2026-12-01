@@ -22,7 +22,7 @@
     "visible": true,
     "statusId": "active",
     "cycle": true,
-    "random": false,
+    "random": true,
     "categories": [
       "c-mx52gth9-2p1ax2"
     ],
@@ -156,7 +156,8 @@
       "samp",
       "bannerlord",
       "majestic"
-    ]
+    ],
+    "random": true
   },
   "wiggle": {
     "name": "Wiggle",
