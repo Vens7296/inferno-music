@@ -664,5 +664,29 @@
       "shuffle": false,
       "cycle": true
     }
+  },
+  "booyaa": {
+    "name": "BooYaa",
+    "since": 2010,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/booyaa/portrait/1796158712881-lmxu6fr.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "statusId": "former",
+    "projects": [
+      "samp"
+    ],
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   }
 }
