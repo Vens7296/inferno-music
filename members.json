@@ -741,5 +741,25 @@
     ],
     "sinceMonth": 7,
     "sinceDay": 26
+  },
+  "slavik32": {
+    "name": "Slavik32",
+    "since": 2017,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/slavik32/portrait/1796315356087-r8k69x0.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "sinceMonth": 8,
+    "sinceDay": 29,
+    "statusId": "former"
   }
 }
