@@ -473,7 +473,9 @@
       "samp",
       "majestic",
       "bannerlord"
-    ]
+    ],
+    "sinceMonth": 12,
+    "sinceDay": 24
   },
   "zel": {
     "name": "ZeL",
