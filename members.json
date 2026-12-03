@@ -647,7 +647,9 @@
     "projects": [
       "majestic",
       "samp"
-    ]
+    ],
+    "sinceMonth": 11,
+    "sinceDay": 1
   },
   "_hallSettings": {
     "statuses": [
