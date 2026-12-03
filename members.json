@@ -161,7 +161,9 @@
       "bannerlord",
       "majestic"
     ],
-    "random": true
+    "random": true,
+    "sinceMonth": 4,
+    "sinceDay": 17
   },
   "wiggle": {
     "name": "Wiggle",
