@@ -133,7 +133,9 @@
       "samp",
       "bannerlord",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 5,
+    "sinceDay": 13
   },
   "alex": {
     "name": "Alex.V",
