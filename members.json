@@ -552,7 +552,9 @@
     "statusId": "former",
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 9,
+    "sinceDay": 5
   },
   "flonnyx": {
     "name": "Flonnyx",
