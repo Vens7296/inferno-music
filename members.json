@@ -506,7 +506,9 @@
     "statusId": "former",
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 5,
+    "sinceDay": 20
   },
   "antaress": {
     "name": "Antaress",
