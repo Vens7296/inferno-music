@@ -190,7 +190,9 @@
     ],
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 5,
+    "sinceDay": 12
   },
   "ivar": {
     "name": "IvaR",
