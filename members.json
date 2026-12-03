@@ -605,7 +605,9 @@
     "projects": [
       "bannerlord",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 5,
+    "sinceDay": 27
   },
   "serb": {
     "name": "Serb",
