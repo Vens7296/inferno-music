@@ -30,7 +30,9 @@
       "bannerlord",
       "samp",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 5,
+    "sinceDay": 8
   },
   "snake": {
     "name": "Snake",
