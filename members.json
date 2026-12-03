@@ -326,7 +326,9 @@
     "projects": [
       "majestic",
       "samp"
-    ]
+    ],
+    "sinceMonth": 5,
+    "sinceDay": 3
   },
   "ypiter": {
     "name": "Ypiter",
