@@ -510,7 +510,7 @@
   },
   "antaress": {
     "name": "Antaress",
-    "since": 2019,
+    "since": 2018,
     "rank": "Original",
     "tag": "",
     "status": "Экс-участник",
@@ -527,7 +527,9 @@
     "statusId": "former",
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 9,
+    "sinceDay": 3
   },
   "calvados": {
     "name": "Calvados",
