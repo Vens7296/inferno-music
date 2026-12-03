@@ -688,5 +688,26 @@
     "categories": [
       "c-mx52gth9-2p1ax2"
     ]
+  },
+  "s1ngle": {
+    "name": "S1ngle",
+    "since": 2018,
+    "rank": "Original",
+    "tag": "",
+    "status": "В клане",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/s1ngle/portrait/1796296672831-qr8us8s.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "statusId": "active",
+    "projects": [
+      "samp"
+    ]
   }
 }
