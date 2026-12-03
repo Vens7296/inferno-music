@@ -799,5 +799,31 @@
     "sinceMonth": 4,
     "sinceDay": 14,
     "statusId": "former"
+  },
+  "fenitez": {
+    "name": "Fenitez",
+    "since": 2017,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/fenitez/portrait/1796328400746-38tjmok.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "statusId": "former",
+    "sinceMonth": 8,
+    "sinceDay": 6,
+    "projects": [
+      "samp"
+    ],
+    "categories": [
+      "c-mx52gth9-2p1ax2"
+    ]
   }
 }
