@@ -371,7 +371,9 @@
     "statusId": "active",
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 12,
+    "sinceDay": 7
   },
   "barbosa": {
     "name": "Barbosa",
@@ -416,7 +418,9 @@
     ],
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 12,
+    "sinceDay": 6
   },
   "drey": {
     "name": "DreY",
