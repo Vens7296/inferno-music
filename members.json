@@ -109,7 +109,9 @@
       "samp",
       "bannerlord",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 11,
+    "sinceDay": 25
   },
   "gungster": {
     "name": "GunGsteR",
