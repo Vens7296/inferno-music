@@ -571,7 +571,9 @@
     "projects": [
       "samp",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 8,
+    "sinceDay": 19
   },
   "astaroth": {
     "name": "Astaroth",
