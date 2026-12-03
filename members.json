@@ -62,7 +62,9 @@
       "samp"
     ],
     "cycle": true,
-    "random": true
+    "random": true,
+    "sinceMonth": 4,
+    "sinceDay": 25
   },
   "madmax": {
     "name": "MadMax",
