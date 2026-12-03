@@ -448,7 +448,9 @@
     ],
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 1,
+    "sinceDay": 22
   },
   "light": {
     "name": "Light",
