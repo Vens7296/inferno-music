@@ -354,7 +354,9 @@
       "samp",
       "bannerlord",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 7,
+    "sinceDay": 29
   },
   "tawer": {
     "name": "TaWeR",
