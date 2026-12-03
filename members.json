@@ -222,7 +222,9 @@
       "bannerlord",
       "samp",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 12,
+    "sinceDay": 16
   },
   "urban": {
     "name": "Urban",
@@ -270,7 +272,8 @@
     "projects": [
       "samp",
       "majestic"
-    ]
+    ],
+    "sinceMonth": 7
   },
   "markus": {
     "name": "Markus",
@@ -699,7 +702,8 @@
     ],
     "categories": [
       "c-mx52gth9-2p1ax2"
-    ]
+    ],
+    "sinceMonth": 6
   },
   "s1ngle": {
     "name": "S1ngle",
@@ -720,6 +724,8 @@
     "statusId": "active",
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 7,
+    "sinceDay": 26
   }
 }
