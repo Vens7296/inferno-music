@@ -389,7 +389,9 @@
     "visible": true,
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 12,
+    "sinceDay": 3
   },
   "sam65th": {
     "name": "Sam65th",
