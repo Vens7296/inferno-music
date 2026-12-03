@@ -299,7 +299,9 @@
     ],
     "projects": [
       "samp"
-    ]
+    ],
+    "sinceMonth": 8,
+    "sinceDay": 26
   },
   "hokuto": {
     "name": "Hokuto",
