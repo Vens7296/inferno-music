@@ -815,7 +815,7 @@
     "screenshots": [],
     "videos": [],
     "achievements": [],
-    "visible": false,
+    "visible": true,
     "statusId": "former",
     "sinceMonth": 8,
     "sinceDay": 6,
