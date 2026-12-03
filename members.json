@@ -247,7 +247,9 @@
       "majestic",
       "samp",
       "bannerlord"
-    ]
+    ],
+    "sinceMonth": 2,
+    "sinceDay": 22
   },
   "silver": {
     "name": "S1lver",
