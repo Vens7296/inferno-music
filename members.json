@@ -779,5 +779,25 @@
     "sinceMonth": 8,
     "sinceDay": 29,
     "statusId": "former"
+  },
+  "serious": {
+    "name": "Serious",
+    "since": 2019,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/serious/portrait/1796319698410-18awizu.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "sinceMonth": 4,
+    "sinceDay": 14,
+    "statusId": "former"
   }
 }
