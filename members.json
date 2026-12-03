@@ -468,7 +468,9 @@
       "samp",
       "majestic",
       "bannerlord"
-    ]
+    ],
+    "sinceMonth": 7,
+    "sinceDay": 19
   },
   "enigma": {
     "name": "Enigma",
