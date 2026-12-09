@@ -845,5 +845,25 @@
     "sinceMonth": 3,
     "sinceDay": 1,
     "statusId": "former"
+  },
+  "morte": {
+    "name": "Morte",
+    "since": 2019,
+    "rank": "Original",
+    "tag": "",
+    "status": "Связь потеряна",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/morte/portrait/1796820939435-ox0x7r7.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "statusId": "lost",
+    "sinceMonth": 4,
+    "sinceDay": 24
   }
 }
