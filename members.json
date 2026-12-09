@@ -825,5 +825,25 @@
     "categories": [
       "c-mx52gth9-2p1ax2"
     ]
+  },
+  "syria": {
+    "name": "Syria",
+    "since": 2015,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/syria/portrait/1796820334401-v8zhl5t.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "sinceMonth": 3,
+    "sinceDay": 1,
+    "statusId": "former"
   }
 }
