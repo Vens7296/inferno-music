@@ -911,7 +911,7 @@
     "screenshots": [],
     "videos": [],
     "achievements": [],
-    "visible": false,
+    "visible": true,
     "statusId": "active",
     "projects": [
       "majestic"
