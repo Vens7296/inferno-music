@@ -895,5 +895,26 @@
     "projects": [
       "samp"
     ]
+  },
+  "mark": {
+    "name": "Mark",
+    "since": 2021,
+    "rank": "Original",
+    "tag": "",
+    "status": "В клане",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/mark/portrait/1796852681281-wmlh3qd.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": false,
+    "statusId": "active",
+    "projects": [
+      "majestic"
+    ]
   }
 }
