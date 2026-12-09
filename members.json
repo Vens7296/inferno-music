@@ -872,5 +872,28 @@
       "majestic",
       "samp"
     ]
+  },
+  "franklin": {
+    "name": "Franklin",
+    "since": 2015,
+    "rank": "Original",
+    "tag": "",
+    "status": "Экс-участник",
+    "location": "",
+    "callsign": "",
+    "motto": "",
+    "description": "",
+    "portrait": "media/franklin/portrait/1796847673250-hzhtue0.png",
+    "tracks": [],
+    "screenshots": [],
+    "videos": [],
+    "achievements": [],
+    "visible": true,
+    "sinceMonth": 7,
+    "sinceDay": 25,
+    "statusId": "former",
+    "projects": [
+      "samp"
+    ]
   }
 }
