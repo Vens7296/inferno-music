@@ -844,7 +844,10 @@
     "visible": true,
     "sinceMonth": 3,
     "sinceDay": 1,
-    "statusId": "former"
+    "statusId": "former",
+    "projects": [
+      "samp"
+    ]
   },
   "morte": {
     "name": "Morte",
@@ -864,6 +867,10 @@
     "visible": true,
     "statusId": "lost",
     "sinceMonth": 4,
-    "sinceDay": 24
+    "sinceDay": 24,
+    "projects": [
+      "majestic",
+      "samp"
+    ]
   }
 }
